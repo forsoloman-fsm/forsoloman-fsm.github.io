@@ -1,0 +1,9 @@
+# GoldenBook (com.soloman.goldenbook) — Authorized Digital Sellers (app-ads.txt)
+# Developer: SOLO MAN
+#
+# PHASE 2 (After Amazon Appstore approval):
+# 1. Open Google AdMob -> Apps -> View all apps -> app-ads.txt
+# 2. Copy your official AdMob publisher snippet line
+# 3. Replace the example line below (remove the #) and commit to GitHub Pages:
+#
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
