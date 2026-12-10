@@ -6,4 +6,4 @@
 # 2. Copy your official AdMob publisher snippet line
 # 3. Replace the example line below (remove the #) and commit to GitHub Pages:
 #
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-4845032868451969, DIRECT, f08c47fec0942fa0
